@@ -1,0 +1,12 @@
+# Claude API key (or set ANTHROPIC_API_KEY environment variable)
+api_key: ""
+# Default model
+model: "claude-opus-4-6"
+# API base URL (for proxy endpoints, e.g. MiniMax; or set ANTHROPIC_BASE_URL env var)
+base_url: ""
+# Path to base resume (relative to this file or absolute)
+base_resume: "../resume_base.md"
+# Default page limit
+default_pages: 2
+# Default output directory (relative to this file or absolute)
+output_dir: "./output"

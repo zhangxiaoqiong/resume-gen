@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.venv/
+*.egg-info/
+output/*.md
+output/*.pdf
+output/*.docx
+!output/.gitkeep
+
+# User config (contains API key)
+config.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
